@@ -11,19 +11,23 @@ pipeline {
             }
         }
 
+        stage('Check Docker') {
+            steps {
+                bat '"C:\\Users\\GOVIND KNT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
+            }
+        }
+
         stage('Docker Build') {
             steps {
                 echo 'Building Docker image'
 
-                bat 'docker build -t devops-monitor-app:%BUILD_NUMBER% .\\sample-app'
+                bat '"C:\\Users\\GOVIND KNT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t devops-monitor-app:%BUILD_NUMBER% .\\sample-app'
             }
         }
 
         stage('Verify Docker Image') {
             steps {
-                echo 'Verifying Docker image'
-
-                bat 'docker images devops-monitor-app'
+                bat '"C:\\Users\\GOVIND KNT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" images devops-monitor-app'
             }
         }
     }
