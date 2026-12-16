@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DevOps Monitoring Platform</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>DevOps AI</h2>
+
+    <nav>
+        <a class="active" href="/">Dashboard</a>
+        <a href="#metrics">Infrastructure</a>
+        <a href="#incidents">Incidents</a>
+        <a href="#logs">Application Logs</a>
+        <a href="#ai">AI Assistant</a>
+    </nav>
+
+    <p class="sidebar-footer">Version 1.0.0</p>
+</div>
+
+<main class="main-content">
+
+    <header>
+        <div>
+            <h1>Operations Dashboard</h1>
+            <p>Monitor your application and infrastructure</p>
+        </div>
+
+        <span class="status" id="health">
+            Checking...
+        </span>
+    </header>
+
+    <section class="cards" id="metrics">
+
+        <div class="card">
+            <p>Application Status</p>
+            <h2 id="app-status">Loading...</h2>
+        </div>
+
+        <div class="card">
+            <p>CPU Usage</p>
+            <h2 id="cpu">0%</h2>
+        </div>
+
+        <div class="card">
+            <p>Memory Usage</p>
+            <h2 id="memory">0%</h2>
+        </div>
+
+        <div class="card">
+            <p>Application Uptime</p>
+            <h2 id="uptime">0 sec</h2>
+        </div>
+
+    </section>
+
+    <section class="panel" id="incidents">
+
+        <div class="panel-header">
+            <h2>Incident Management</h2>
+
+            <button onclick="simulateError()">
+                Simulate Error
+            </button>
+        </div>
+
+        <div id="incident-list">
+            Loading incidents...
+        </div>
+
+    </section>
+
+    <section class="panel" id="logs">
+
+        <h2>Application Logs</h2>
+
+        <div class="log-box" id="log-box">
+            Waiting for application events...
+        </div>
+
+    </section>
+
+    <section class="panel" id="ai">
+
+        <h2>AI Incident Assistant</h2>
+
+        <p>
+            AI-powered incident analysis will be integrated
+            in a later development stage.
+        </p>
+
+        <div class="ai-placeholder">
+            AI assistant coming soon...
+        </div>
+
+    </section>
+
+    <footer>
+        DevOps Operations & Monitoring Platform
+    </footer>
+
+</main>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
